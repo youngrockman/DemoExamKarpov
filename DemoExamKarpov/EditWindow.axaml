@@ -1,0 +1,21 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="DemoExamKarpov.EditWindow"
+        Title="EditWindow">
+	<StackPanel Margin="5" VerticalAlignment="Center" Orientation="Vertical">
+		<TextBox Width="200" Watermark="Введите Id" Margin="5" Name="IdBox"/>
+		<TextBox Width="200" Watermark="Введите логин" Margin="5" Name="NameBox"/>
+		<TextBox Width="200" Watermark="Введите ИНН" Margin="5" Name="INNBox"/>
+		<TextBox Width="200" Watermark="Введите Адрес" Margin="5" Name="AdresBox"/>
+		<TextBox Width="200" Watermark="Введите Пароль" Margin="5" Name="PasswordBox"/>
+		<TextBox Width="200" Watermark="Введите телефон" Margin="5" Name="PhoneBox"/>
+
+
+
+		<Button Content="Назад" HorizontalAlignment="Center" Click="BackButton_Click" />
+		<Button Content="Изменить пользователя" HorizontalAlignment="Center" Margin="5" Click="EditUser_Click"/>
+	</StackPanel>
+</Window>

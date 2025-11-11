@@ -1,0 +1,22 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="DemoExamKarpov.AuthorizeWindow"
+        Title="Окно авторизации">
+	<DockPanel>
+		<StackPanel DockPanel.Dock="Top" Margin="5" Orientation="Horizontal" HorizontalAlignment="Center">
+			<TextBlock Text="Добро пожаловать в окно авторизации"/>
+		</StackPanel>
+		<StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Center" Margin="5">
+			<Button Content="Войти" HorizontalAlignment="Center" Margin="5" Click="Authorize_Click"/>
+			<Button Content="Выйти" HorizontalAlignment="Center" Margin="5" Click="Close_Click"/>
+		</StackPanel>
+		<StackPanel Orientation="Vertical" Margin="250">
+			<TextBox Margin="5" Width="200"  VerticalAlignment="Center" Watermark="Логин" Name="LoginBox"/>
+			<TextBox Margin="5" Width="200"  VerticalAlignment="Center" Watermark="Пароль" Name="PasswordBox"/>
+		</StackPanel>
+	</DockPanel>
+	
+</Window>
